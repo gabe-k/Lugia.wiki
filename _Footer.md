@@ -1,1 +1,1 @@
-> ojijiofjoidsgf<script>alert()</script>
+> ojijiofjoidsgf
