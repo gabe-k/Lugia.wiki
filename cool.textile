@@ -1,2 +1,2 @@
 "<script>alert()</script>":<script>alert()</script>Welcome to the Lugia wiki!
-"testing TESTING":cool COOL
+"testing TESTING":cool" COOL
